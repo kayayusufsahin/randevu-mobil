@@ -4,7 +4,7 @@
 
 ## Çalıştırma
 
-Önce API'yi başlat:
+Flutter 3.44 ile yazıldı. Önce API'yi başlat:
 
 ```
 git clone https://github.com/kayayusufsahin/RandevuApi
